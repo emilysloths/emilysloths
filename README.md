@@ -1,44 +1,54 @@
-# Hi, I'm emilysloths
+# Hi, I'm Amy Merin Thomas
 
-I build practical AI and data tools that turn messy information into clear, useful decisions. I enjoy projects that combine thoughtful interfaces, reliable evaluation, and systems that are understandable enough for people to trust.
+I am a computer science graduate student at Stevens Institute of Technology, concentrating in machine learning, with professional software engineering experience and a strong interest in AI, data quality, and decision-support systems.
+
+I like building tools that make complex information easier to search, validate, explain, and act on.
 
 ## What I Work On
 
-- AI-assisted decision support
-- Retrieval-augmented applications
-- Local document search and semantic indexing
-- Python tools with clean interfaces and repeatable tests
-- Data analysis, evaluation workflows, and applied machine learning
+- AI and machine learning applications
+- Retrieval-augmented generation and LLM workflows
+- Data validation, analytics, and reporting systems
+- Decision-support tools with transparent scoring and evidence
+- Backend, dashboard, and full-stack application development
 
 ## Featured Project
 
 ### [AI Infrastructure Decision Support](https://github.com/emilysloths/ai-infra-decision-support)
 
-An AI-assisted planning assistant for infrastructure decision-making. It combines document ingestion, local semantic search, TF-IDF fallback retrieval, configurable scoring, Streamlit interaction, and benchmark evaluation to produce structured recommendations with evidence and tradeoffs.
+An AI-assisted planning assistant for infrastructure decision-making. It ingests policy and project documents, builds a local retrieval workflow, ranks alternatives with multi-criteria decision analysis, and generates structured recommendations with citations, confidence scores, and tradeoffs.
 
-Tech used: Python, Streamlit, Sentence Transformers, Chroma, scikit-learn, pypdf, python-docx, unittest
+Built with Python, Streamlit, Sentence Transformers, Chroma, scikit-learn, pypdf, python-docx, and unittest.
+
+## Experience Snapshot
+
+- Software engineer experience at NielsenIQ, supporting internal analytics applications using AngularJS, Spring Boot, PL/SQL, ExtJS, and Java
+- Hands-on work with large datasets, data quality checks, system validation, dashboards, and reporting workflows
+- Graduate coursework in machine learning, natural language processing, knowledge discovery, and data mining
+- Research experience in land use and land cover change detection using semi-automatic classification and GIS data
+
+## Technical Toolkit
+
+```text
+Languages:      Python, SQL, Java, JavaScript, C++
+AI/ML:          Machine learning, NLP, RAG, LLM applications
+Data:           Pandas, NumPy, data cleaning, validation, statistics
+Systems:        API development, data pipelines, debugging, testing
+Tools:          Git, Linux CLI, Excel, Google Sheets, Streamlit
+```
 
 ## Current Focus
 
-I am currently building and refining tools around:
+I am currently exploring:
 
-- retrieval quality and evidence-grounded answers
-- transparent scoring and recommendation logic
-- user-friendly AI interfaces
-- evaluation that makes AI behavior easier to inspect
+- evidence-grounded AI systems
+- retrieval quality and evaluation
+- explainable recommendation workflows
+- practical ML projects with clear user impact
 
-## Tools And Technologies
+## Beyond Code
 
-```text
-Languages:      Python, SQL, Markdown
-AI/Data:        Retrieval, embeddings, scikit-learn, evaluation
-Apps:           Streamlit, CLI tools, local-first workflows
-Practices:      Testing, documentation, structured project design
-```
-
-## Working Style
-
-I care about making technical work clear, calm, and useful. My favorite projects are the ones where good engineering helps people move from information overload to a confident next step.
+I bring a detail-oriented, collaborative style shaped by software engineering, research, student leadership, and volunteer experience. I enjoy working across cultures and teams, translating ambiguous problems into organized, testable work.
 
 ## Connect
 
